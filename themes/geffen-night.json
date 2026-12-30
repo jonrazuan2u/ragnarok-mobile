@@ -1,0 +1,22 @@
+{
+  "id": "geffen-night",
+  "label": "Geffen Night",
+  "mode": "dark",
+  "syntax": {
+    "background": "#0B1120",
+    "foreground": "#E8ECF4",
+    "comment": "#8E9BB0",
+    "keyword": "#93C5FD",
+    "string": "#4ADE80",
+    "number": "#FCD34D",
+    "function": "#60A5FA"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/wallpapers/geffen-city-night.jpg"
+    },
+    "chat": {
+      "src": "assets/wallpapers/geffen-city-night.jpg"
+    }
+  }
+}

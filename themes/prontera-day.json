@@ -1,0 +1,22 @@
+{
+  "id": "prontera-day",
+  "label": "Prontera Day",
+  "mode": "light",
+  "syntax": {
+    "background": "#F0E9DA",
+    "foreground": "#1E2538",
+    "comment": "#5C667E",
+    "keyword": "#1D4ED8",
+    "string": "#166534",
+    "number": "#9A3412",
+    "function": "#2B6CE6"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/wallpapers/prontera-city-day.jpg"
+    },
+    "chat": {
+      "src": "assets/wallpapers/prontera-city-day.jpg"
+    }
+  }
+}

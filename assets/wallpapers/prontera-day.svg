@@ -1,0 +1,271 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Prontera Day pastel sky wallpaper with drifting Payon cherry petals and Poring silhouettes">
+  <defs>
+    <!-- Soft pastel Payon/Prontera sky wash -->
+    <linearGradient id="skyWash" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DCEBFF" stop-opacity="0.72"/>
+      <stop offset="38%" stop-color="#EEF4FB" stop-opacity="0.45"/>
+      <stop offset="72%" stop-color="#FAF6EE" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#F7EBD6" stop-opacity="0.68"/>
+    </linearGradient>
+
+    <!-- Warm golden sun haze in upper-left corner -->
+    <radialGradient id="sunGlow" cx="10%" cy="14%" r="36%">
+      <stop offset="0%" stop-color="#FFE6A8" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#FFF2CC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Blossom glow in upper-right corner -->
+    <radialGradient id="sakuraGlow" cx="92%" cy="18%" r="34%">
+      <stop offset="0%" stop-color="#FFD6E4" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#FFE8F0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Strong center Chat reading column veil -->
+    <linearGradient id="centerVeil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FAF6EE" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#FAF6EE" stop-opacity="0.72"/>
+      <stop offset="30%" stop-color="#FAF6EE" stop-opacity="0.96"/>
+      <stop offset="50%" stop-color="#FAF6EE" stop-opacity="0.99"/>
+      <stop offset="70%" stop-color="#FAF6EE" stop-opacity="0.96"/>
+      <stop offset="82%" stop-color="#FAF6EE" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft cloud gradient -->
+    <linearGradient id="cloudGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#EBF2FA" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <!-- Floating Poring pastel silhouette gradient -->
+    <radialGradient id="poringPink" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFE2EB" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#F7A8C1" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#E37C9D" stop-opacity="0.34"/>
+    </radialGradient>
+
+    <radialGradient id="poringBlue" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#DCEBFF" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#8CB8F2" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#5B91DA" stop-opacity="0.28"/>
+    </radialGradient>
+
+    <radialGradient id="poringGold" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFF5CF" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#F0C969" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#D9A33A" stop-opacity="0.24"/>
+    </radialGradient>
+
+    <!-- Cherry petal shape -->
+    <path id="petalShape" d="M0,-9 C5,-8 9,-2 5,6 C2,10 -2,10 -5,6 C-9,-2 -5,-8 0,-9 Z"/>
+
+    <!-- Prontera distant spire silhouette -->
+    <linearGradient id="hillFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C8DCF4" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="goldHill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8D8B5" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FAF6EE" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <style>
+      .cloud-drift-l { animation: cloudDrift 28s ease-in-out infinite; }
+      .cloud-drift-r { animation: cloudDrift 34s ease-in-out infinite reverse; }
+
+      .poring-bob-1 { animation: poringBob 6.5s ease-in-out infinite; transform-origin: center; }
+      .poring-bob-2 { animation: poringBob 7.8s ease-in-out infinite -2.4s; transform-origin: center; }
+      .poring-bob-3 { animation: poringBob 8.6s ease-in-out infinite -4.1s; transform-origin: center; }
+
+      .petal-fall-1 { animation: petalFallA 18s linear infinite; }
+      .petal-fall-2 { animation: petalFallB 22s linear infinite -6s; }
+      .petal-fall-3 { animation: petalFallA 20s linear infinite -11s; }
+      .petal-fall-4 { animation: petalFallB 25s linear infinite -3s; }
+      .petal-fall-5 { animation: petalFallA 19s linear infinite -14s; }
+      .petal-fall-6 { animation: petalFallB 23s linear infinite -9s; }
+      .petal-fall-7 { animation: petalFallA 21s linear infinite -4s; }
+      .petal-fall-8 { animation: petalFallB 24s linear infinite -15s; }
+
+      .sparkle { animation: gentleTwinkle 5.2s ease-in-out infinite; }
+      .sparkle-d { animation: gentleTwinkle 6.4s ease-in-out infinite -2.1s; }
+
+      @keyframes cloudDrift {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(22px); }
+      }
+
+      @keyframes poringBob {
+        0%, 100% { transform: translateY(0px) scale(1, 1); }
+        50% { transform: translateY(-10px) scale(1.02, 0.98); }
+      }
+
+      @keyframes petalFallA {
+        0% { transform: translate(0px, -40px) rotate(0deg); opacity: 0; }
+        10% { opacity: 0.72; }
+        50% { transform: translate(28px, 500px) rotate(140deg); opacity: 0.62; }
+        90% { opacity: 0.45; }
+        100% { transform: translate(-12px, 1040px) rotate(290deg); opacity: 0; }
+      }
+
+      @keyframes petalFallB {
+        0% { transform: translate(0px, -40px) rotate(20deg); opacity: 0; }
+        12% { opacity: 0.65; }
+        50% { transform: translate(-30px, 510px) rotate(-130deg); opacity: 0.56; }
+        88% { opacity: 0.4; }
+        100% { transform: translate(18px, 1040px) rotate(-260deg); opacity: 0; }
+      }
+
+      @keyframes gentleTwinkle {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.75; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Base ivory canvas -->
+  <rect width="1600" height="1000" fill="#FAF6EE"/>
+  <rect width="1600" height="1000" fill="url(#skyWash)"/>
+  <rect width="1600" height="1000" fill="url(#sunGlow)"/>
+  <rect width="1600" height="1000" fill="url(#sakuraGlow)"/>
+
+  <!-- Left Margin Scenery: Prontera floating sky & distant castle spires -->
+  <g id="left-margin" aria-hidden="true">
+    <!-- Floating clouds -->
+    <g class="cloud-drift-l">
+      <path d="M-40,190 C-10,150 55,148 82,175 C106,154 162,158 180,190 C210,194 226,218 214,234 C180,240 10,242 -40,236 Z" fill="url(#cloudGrad)"/>
+      <path d="M22,370 C48,342 98,344 118,366 C140,350 184,356 196,380 C216,384 222,402 204,410 C150,414 55,414 20,408 Z" fill="url(#cloudGrad)" opacity="0.72"/>
+    </g>
+
+    <!-- Distant Prontera hills & spires -->
+    <path d="M0,740 Q110,670 220,730 T360,760 L360,1000 L0,1000 Z" fill="url(#hillFade)"/>
+    <path d="M0,825 Q125,770 250,835 L330,1000 L0,1000 Z" fill="url(#goldHill)"/>
+
+    <!-- Subtle Prontera spire silhouette on far left -->
+    <g fill="#B9CEE8" opacity="0.32">
+      <rect x="46" y="618" width="22" height="130" rx="2"/>
+      <polygon points="57,540 38,622 76,622"/>
+      <rect x="92" y="655" width="38" height="95" rx="2"/>
+      <polygon points="111,592 84,658 138,658"/>
+      <rect x="148" y="690" width="18" height="68" rx="2"/>
+      <polygon points="157,642 142,692 172,692"/>
+      <!-- Tiny flag banner -->
+      <line x1="57" y1="540" x2="57" y2="518" stroke="#9EB9DB" stroke-width="2"/>
+      <polygon points="57,518 74,524 57,530" fill="#E5B342" opacity="0.65"/>
+    </g>
+
+    <!-- Soft floating Poring silhouettes (left edge) -->
+    <g class="poring-bob-1" transform="translate(116, 485)">
+      <ellipse cx="0" cy="48" rx="40" ry="7" fill="#D5B994" opacity="0.22"/>
+      <path d="M-40,12 C-42,-20 -18,-36 0,-44 C18,-36 42,-20 40,12 C38,34 22,42 0,42 C-22,42 -38,34 -40,12 Z" fill="url(#poringPink)"/>
+      <ellipse cx="-14" cy="-12" rx="10" ry="6" transform="rotate(-24 -14 -12)" fill="#FFFFFF" opacity="0.65"/>
+      <!-- Cute subtle face -->
+      <circle cx="-11" cy="8" r="2.8" fill="#6E4658" opacity="0.45"/>
+      <circle cx="11" cy="8" r="2.8" fill="#6E4658" opacity="0.45"/>
+      <path d="M-4,15 Q0,19 4,15" fill="none" stroke="#6E4658" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+    </g>
+
+    <!-- Smaller floating Poporing / Marin silhouette -->
+    <g class="poring-bob-2" transform="translate(216, 290) scale(0.58)">
+      <path d="M-38,10 C-40,-18 -16,-34 0,-40 C16,-34 40,-18 38,10 C36,30 20,38 0,38 C-20,38 -36,30 -38,10 Z" fill="url(#poringBlue)"/>
+      <ellipse cx="-12" cy="-12" rx="9" ry="5" transform="rotate(-22 -12 -12)" fill="#FFFFFF" opacity="0.6"/>
+      <circle cx="-10" cy="7" r="2.8" fill="#35527A" opacity="0.38"/>
+      <circle cx="10" cy="7" r="2.8" fill="#35527A" opacity="0.38"/>
+    </g>
+
+    <!-- Gilded floating diamond motes -->
+    <g class="sparkle" fill="#E5B342">
+      <polygon points="78,280 82,290 92,294 82,298 78,308 74,298 64,294 74,290"/>
+      <polygon points="184,562 187,569 194,572 187,575 184,582 181,575 174,572 181,569" opacity="0.65"/>
+    </g>
+
+    <!-- Drifting Payon cherry petals (left margin) -->
+    <g fill="#F4A8C0" opacity="0.68">
+      <g class="petal-fall-1" transform="translate(64, 0)"><use href="#petalShape" transform="scale(0.95)"/></g>
+      <g class="petal-fall-2" transform="translate(152, 0)"><use href="#petalShape" transform="scale(0.72)"/></g>
+      <g class="petal-fall-3" transform="translate(228, 0)"><use href="#petalShape" transform="scale(0.85)" fill="#F9C6D6"/></g>
+      <g class="petal-fall-4" transform="translate(105, 0)"><use href="#petalShape" transform="scale(0.62)" fill="#FDE0EA"/></g>
+    </g>
+  </g>
+
+  <!-- Right Margin Scenery: Payon cherry blossom branch silhouette & floating Porings -->
+  <g id="right-margin" aria-hidden="true">
+    <!-- Floating clouds -->
+    <g class="cloud-drift-r">
+      <path d="M1370,150 C1400,122 1455,124 1478,148 C1502,126 1562,130 1584,158 C1610,162 1625,186 1612,202 C1550,208 1405,208 1368,200 Z" fill="url(#cloudGrad)"/>
+      <path d="M1412,350 C1440,322 1492,326 1514,346 C1536,332 1586,338 1606,364 L1606,396 C1540,400 1445,400 1408,392 Z" fill="url(#cloudGrad)" opacity="0.72"/>
+    </g>
+
+    <!-- Distant Payon hills -->
+    <path d="M1240,765 Q1380,680 1500,720 T1600,690 L1600,1000 L1240,1000 Z" fill="url(#hillFade)"/>
+    <path d="M1290,835 Q1445,765 1600,820 L1600,1000 L1290,1000 Z" fill="url(#goldHill)"/>
+
+    <!-- Subtle Payon pagoda-inspired tiered roof on far right -->
+    <g fill="#C9B2A8" opacity="0.26">
+      <path d="M1462,672 Q1508,658 1554,672 L1540,686 L1476,686 Z"/>
+      <rect x="1484" y="686" width="48" height="28"/>
+      <path d="M1452,714 Q1508,698 1564,714 L1548,728 L1468,728 Z"/>
+      <rect x="1474" y="728" width="68" height="44"/>
+      <path d="M1440,772 Q1508,754 1576,772 L1558,788 L1458,788 Z"/>
+    </g>
+
+    <!-- Soft Payon cherry branch framing top-right corner -->
+    <g stroke="#B88E8E" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.34">
+      <path d="M1610,68 Q1518,96 1442,158"/>
+      <path d="M1530,102 Q1502,144 1478,196" stroke-width="2.5"/>
+    </g>
+    <g opacity="0.48">
+      <circle cx="1518" cy="96" r="18" fill="#F8BBD0"/>
+      <circle cx="1478" cy="128" r="22" fill="#FCD5E3"/>
+      <circle cx="1442" cy="158" r="15" fill="#F4A8C0"/>
+      <circle cx="1556" cy="76" r="24" fill="#FCD5E3"/>
+      <circle cx="1484" cy="188" r="13" fill="#F8BBD0"/>
+      <circle cx="1564" cy="126" r="16" fill="#FDE6EE"/>
+    </g>
+
+    <!-- Soft floating Angeling / Golden Poring silhouette (right edge) -->
+    <g class="poring-bob-3" transform="translate(1476, 520)">
+      <ellipse cx="0" cy="48" rx="40" ry="7" fill="#D5B994" opacity="0.22"/>
+      <!-- Soft golden halo -->
+      <ellipse cx="0" cy="-54" rx="22" ry="5.5" fill="none" stroke="#E5B342" stroke-width="2.5" opacity="0.52"/>
+      <path d="M-40,12 C-42,-20 -18,-36 0,-44 C18,-36 42,-20 40,12 C38,34 22,42 0,42 C-22,42 -38,34 -40,12 Z" fill="url(#poringGold)"/>
+      <ellipse cx="-14" cy="-12" rx="10" ry="6" transform="rotate(-24 -14 -12)" fill="#FFFFFF" opacity="0.68"/>
+      <circle cx="-11" cy="8" r="2.8" fill="#785A1A" opacity="0.42"/>
+      <circle cx="11" cy="8" r="2.8" fill="#785A1A" opacity="0.42"/>
+      <path d="M-4,15 Q0,19 4,15" fill="none" stroke="#785A1A" stroke-width="2" stroke-linecap="round" opacity="0.38"/>
+    </g>
+
+    <!-- Tiny pink Poring drifting higher right -->
+    <g class="poring-bob-1" transform="translate(1390, 310) scale(0.5)">
+      <path d="M-38,10 C-40,-18 -16,-34 0,-40 C16,-34 40,-18 38,10 C36,30 20,38 0,38 C-20,38 -36,30 -38,10 Z" fill="url(#poringPink)"/>
+      <ellipse cx="-12" cy="-12" rx="9" ry="5" transform="rotate(-22 -12 -12)" fill="#FFFFFF" opacity="0.6"/>
+      <circle cx="-10" cy="7" r="2.8" fill="#6E4658" opacity="0.38"/>
+      <circle cx="10" cy="7" r="2.8" fill="#6E4658" opacity="0.38"/>
+    </g>
+
+    <!-- Gilded floating diamond motes -->
+    <g class="sparkle-d" fill="#E5B342">
+      <polygon points="1518,332 1522,342 1532,346 1522,350 1518,360 1514,350 1504,346 1514,342"/>
+      <polygon points="1408,618 1411,625 1418,628 1411,631 1408,638 1405,631 1398,628 1405,625" opacity="0.6"/>
+    </g>
+
+    <!-- Drifting Payon cherry petals (right margin) -->
+    <g fill="#F4A8C0" opacity="0.68">
+      <g class="petal-fall-5" transform="translate(1386, 0)"><use href="#petalShape" transform="scale(0.82)"/></g>
+      <g class="petal-fall-6" transform="translate(1468, 0)"><use href="#petalShape" transform="scale(0.96)" fill="#F9C6D6"/></g>
+      <g class="petal-fall-7" transform="translate(1538, 0)"><use href="#petalShape" transform="scale(0.7)"/></g>
+      <g class="petal-fall-8" transform="translate(1428, 0)"><use href="#petalShape" transform="scale(0.6)" fill="#FDE0EA"/></g>
+    </g>
+  </g>
+
+  <!-- Strong readability contrast veil over center Chat reading column -->
+  <rect width="1600" height="1000" fill="url(#centerVeil)"/>
+</svg>

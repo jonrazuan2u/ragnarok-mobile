@@ -1,0 +1,125 @@
+/* Ragnarok Mobile — Paired Light (Prontera Day) & Dark (Geffen Night) Theme */
+
+:root,
+[data-theme="light"],
+.light {
+  color-scheme: light;
+  --background: #FAF6EE;
+  --content: #FAF6EE;
+  --content-veil: rgba(250, 246, 238, 0.94);
+  --card: rgba(255, 255, 255, 0.86);
+  --sidebar: rgba(244, 239, 228, 0.90);
+  --foreground: #1E2538;
+  --muted-foreground: #3A4357;
+  --placeholder: #667085;
+  --code-background: rgba(240, 233, 218, 0.92);
+  --code-foreground: #1E2538;
+  --code-accent: #9A3412;
+  --primary: #2B6CE6;
+  --primary-hover: #2157C2;
+  --primary-foreground: #FFFFFF;
+  --secondary: rgba(239, 231, 212, 0.92);
+  --secondary-foreground: #1E2538;
+  --accent: #E5B342;
+  --accent-surface: rgba(251, 241, 212, 0.92);
+  --accent-foreground: #6E4B07;
+  --link: #1D4ED8;
+  --border: #E5B34280;
+  --card-border: #E5B34280;
+  --divider: #E5B3423D;
+  --wallpaper-url: url("../assets/wallpapers/prontera-city-day.jpg");
+  --reading-veil: linear-gradient(
+    180deg,
+    rgba(250, 246, 238, 0.12) 0%,
+    rgba(250, 246, 238, 0.24) 100%
+  );
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+  --background: #0F172A;
+  --content: #0F172A;
+  --content-veil: rgba(15, 23, 42, 0.32);
+  --card: rgba(22, 32, 54, 0.84);
+  --sidebar: rgba(12, 20, 37, 0.90);
+  --foreground: #F5F2EB;
+  --muted-foreground: #C8D0DF;
+  --placeholder: #8E9BB0;
+  --code-background: rgba(11, 17, 32, 0.90);
+  --code-foreground: #E8ECF4;
+  --code-accent: #FCD34D;
+  --primary: #3B82F6;
+  --primary-hover: #2563EB;
+  --primary-foreground: #FFFFFF;
+  --secondary: rgba(30, 43, 69, 0.90);
+  --secondary-foreground: #F5F2EB;
+  --accent: #E5B342;
+  --accent-surface: rgba(43, 36, 20, 0.90);
+  --accent-foreground: #FDE68A;
+  --link: #93C5FD;
+  --border: #E5B34266;
+  --card-border: #E5B34266;
+  --divider: #E5B34233;
+  --wallpaper-url: url("../assets/wallpapers/geffen-city-night.jpg");
+  --reading-veil: linear-gradient(
+    180deg,
+    rgba(15, 23, 42, 0.14) 0%,
+    rgba(15, 23, 42, 0.28) 100%
+  );
+}
+
+.rm-shell {
+  background-color: var(--background);
+  background-image: var(--wallpaper-url);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: var(--foreground);
+}
+
+.rm-reading-column {
+  background: var(--reading-veil);
+  max-width: 48rem;
+  margin-inline: auto;
+  min-height: 100dvh;
+}
+
+.rm-card {
+  background-color: var(--card);
+  border: 1px solid var(--card-border);
+  color: var(--foreground);
+}
+
+.rm-code {
+  background-color: var(--code-background);
+  color: var(--code-foreground);
+  border: 1px solid var(--divider);
+}
+
+.rm-btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.rm-btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Mobile optimization: soften wallpaper distraction on narrow viewports */
+@media (max-width: 640px) {
+  .rm-reading-column {
+    background: var(--content-veil);
+    max-width: 100%;
+  }
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

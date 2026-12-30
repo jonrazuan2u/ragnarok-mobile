@@ -1,0 +1,15 @@
+{
+  "name": "ragnarok-mobile",
+  "version": "1.0.0",
+  "description": "Paired Light & Dark theme inspired by Ragnarok Mobile: Prontera Day (warm ivory, sapphire & Prontera city view) and Geffen Night (deep astral navy, gold runes & Geffen city view).",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "theme",
+    "ragnarok",
+    "prontera",
+    "geffen",
+    "light",
+    "dark",
+    "mobile"
+  ]
+}

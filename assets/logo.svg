@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Ragnarok Mobile Theme Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B6CE6"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="poring" cx="38%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#FFE6EF"/>
+      <stop offset="55%" stop-color="#F7A8C1"/>
+      <stop offset="100%" stop-color="#D66D92"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <rect x="6" y="6" width="116" height="116" rx="24" fill="none" stroke="#E5B342" stroke-width="2.5" stroke-opacity="0.78"/>
+  <!-- Golden halo -->
+  <ellipse cx="64" cy="28" rx="20" ry="5.5" fill="none" stroke="#FDE68A" stroke-width="3"/>
+  <!-- Poring silhouette -->
+  <path d="M28,74 C26,44 48,34 64,26 C80,34 102,44 100,74 C98,94 82,102 64,102 C46,102 30,94 28,74 Z" fill="url(#poring)"/>
+  <ellipse cx="50" cy="54" rx="9" ry="5.5" transform="rotate(-24 50 54)" fill="#FFFFFF" opacity="0.75"/>
+  <circle cx="52" cy="70" r="3.6" fill="#3B2330"/>
+  <circle cx="76" cy="70" r="3.6" fill="#3B2330"/>
+  <path d="M59,78 Q64,83 69,78" fill="none" stroke="#3B2330" stroke-width="3" stroke-linecap="round"/>
+</svg>

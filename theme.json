@@ -1,0 +1,98 @@
+{
+  "name": "ragnarok-mobile",
+  "label": "Ragnarok Mobile",
+  "version": "1.0.0",
+  "paired": true,
+  "accessibility": {
+    "target": "WCAG AA (>= 4.5:1 body, code, links)",
+    "reducedMotion": "Supported via @media (prefers-reduced-motion: reduce)",
+    "centerReadingVeil": true,
+    "svgMaxBytes": 524288
+  },
+  "variants": {
+    "light": {
+      "id": "prontera-day",
+      "label": "Prontera Day",
+      "appearance": "light",
+      "colors": {
+        "background": "#FAF6EE",
+        "content": "#FAF6EE",
+        "contentVeil": "rgba(250, 246, 238, 0.94)",
+        "card": "#FFFFFF",
+        "sidebar": "#F4EFE4",
+        "foreground": "#1E2538",
+        "mutedForeground": "#475066",
+        "placeholder": "#667085",
+        "codeBackground": "#F0E9DA",
+        "codeForeground": "#1E2538",
+        "codeAccent": "#9A3412",
+        "primary": "#2B6CE6",
+        "primaryHover": "#2157C2",
+        "primaryForeground": "#FFFFFF",
+        "secondary": "#EFE7D4",
+        "secondaryForeground": "#1E2538",
+        "accent": "#E5B342",
+        "accentSurface": "#FBF1D4",
+        "accentForeground": "#6E4B07",
+        "link": "#1D4ED8",
+        "border": "#E5B3425E",
+        "cardBorder": "#E5B3425E",
+        "divider": "#E5B3423D",
+        "success": "#166534",
+        "warning": "#92400E",
+        "error": "#B91C1C"
+      },
+      "wallpaper": {
+        "src": "./assets/wallpapers/prontera-city-day.jpg",
+        "fallbackSvg": "./assets/wallpapers/prontera-day.svg",
+        "position": "center",
+        "size": "cover",
+        "repeat": "no-repeat",
+        "attachment": "fixed",
+        "centerMask": "linear-gradient(90deg, rgba(250,246,238,0.12) 0%, rgba(250,246,238,0.82) 18%, rgba(250,246,238,0.92) 50%, rgba(250,246,238,0.82) 82%, rgba(250,246,238,0.12) 100%)"
+      }
+    },
+    "dark": {
+      "id": "geffen-night",
+      "label": "Geffen Night",
+      "appearance": "dark",
+      "colors": {
+        "background": "#0F172A",
+        "content": "#0F172A",
+        "contentVeil": "rgba(15, 23, 42, 0.94)",
+        "card": "#162036",
+        "sidebar": "#0C1425",
+        "foreground": "#F5F2EB",
+        "mutedForeground": "#B8C1D1",
+        "placeholder": "#8E9BB0",
+        "codeBackground": "#0B1120",
+        "codeForeground": "#E8ECF4",
+        "codeAccent": "#FCD34D",
+        "primary": "#3B82F6",
+        "primaryHover": "#2563EB",
+        "primaryForeground": "#FFFFFF",
+        "secondary": "#1E2B45",
+        "secondaryForeground": "#F5F2EB",
+        "accent": "#E5B342",
+        "accentSurface": "#2B2414",
+        "accentForeground": "#FDE68A",
+        "link": "#93C5FD",
+        "border": "#E5B3424D",
+        "cardBorder": "#E5B3424D",
+        "divider": "#E5B34233",
+        "success": "#4ADE80",
+        "warning": "#FBBF24",
+        "error": "#F87171"
+      },
+      "wallpaper": {
+        "src": "./assets/wallpapers/geffen-city-night.jpg",
+        "fallbackSvg": "./assets/wallpapers/geffen-night.svg",
+        "position": "center",
+        "size": "cover",
+        "repeat": "no-repeat",
+        "attachment": "fixed",
+        "centerMask": "linear-gradient(90deg, rgba(15,23,42,0.16) 0%, rgba(15,23,42,0.84) 18%, rgba(15,23,42,0.92) 50%, rgba(15,23,42,0.84) 82%, rgba(15,23,42,0.16) 100%)"
+      }
+    }
+  }
+}

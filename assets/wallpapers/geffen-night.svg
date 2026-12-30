@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Geffen Night astral sky wallpaper with Geffen Tower silhouettes, twinkling stars, and faint glowing runes on outer margins">
+  <defs>
+    <!-- Deep astral Geffen night sky -->
+    <linearGradient id="nightSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#091022"/>
+      <stop offset="45%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#13203A"/>
+    </linearGradient>
+
+    <!-- Soft mana nebula glow in upper-left -->
+    <radialGradient id="manaNebulaL" cx="10%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="52%" stop-color="#1E3A8A" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Soft cyan/gold astral glow in upper-right -->
+    <radialGradient id="manaNebulaR" cx="90%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#E5B342" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Strong center Chat reading column contrast veil -->
+    <linearGradient id="nightCenterVeil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#0F172A" stop-opacity="0.76"/>
+      <stop offset="30%" stop-color="#0F172A" stop-opacity="0.96"/>
+      <stop offset="50%" stop-color="#0F172A" stop-opacity="0.99"/>
+      <stop offset="70%" stop-color="#0F172A" stop-opacity="0.96"/>
+      <stop offset="82%" stop-color="#0F172A" stop-opacity="0.76"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Faint tower gradient -->
+    <linearGradient id="towerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E2D4D" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0B1222" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <!-- Soft gold glow for arcane rune rings -->
+    <radialGradient id="runeAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#E5B342" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+
+    <style>
+      .twinkle-a { animation: starTwinkle 4.2s ease-in-out infinite; }
+      .twinkle-b { animation: starTwinkle 5.8s ease-in-out infinite -1.7s; }
+      .twinkle-c { animation: starTwinkle 6.6s ease-in-out infinite -3.3s; }
+
+      .rune-spin-cw { animation: runeSpin 48s linear infinite; transform-origin: center; }
+      .rune-spin-ccw { animation: runeSpin 62s linear infinite reverse; transform-origin: center; }
+      .rune-pulse { animation: runePulse 7.5s ease-in-out infinite; }
+
+      .mote-rise-1 { animation: moteRise 16s ease-in-out infinite; }
+      .mote-rise-2 { animation: moteRise 20s ease-in-out infinite -7s; }
+      .mote-rise-3 { animation: moteRise 18s ease-in-out infinite -12s; }
+
+      @keyframes starTwinkle {
+        0%, 100% { opacity: 0.28; transform: scale(0.92); }
+        50% { opacity: 0.96; transform: scale(1.12); }
+      }
+
+      @keyframes runeSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      @keyframes runePulse {
+        0%, 100% { opacity: 0.26; }
+        50% { opacity: 0.56; }
+      }
+
+      @keyframes moteRise {
+        0% { transform: translateY(30px); opacity: 0; }
+        20% { opacity: 0.65; }
+        80% { opacity: 0.48; }
+        100% { transform: translateY(-90px); opacity: 0; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+          animation: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Deep astral background -->
+  <rect width="1600" height="1000" fill="url(#nightSky)"/>
+  <rect width="1600" height="1000" fill="url(#manaNebulaL)"/>
+  <rect width="1600" height="1000" fill="url(#manaNebulaR)"/>
+
+  <!-- Left Margin: Arcane Geffen rune circle, stars & faint spire -->
+  <g id="left-margin" aria-hidden="true">
+    <!-- Subtle twinkling stars -->
+    <g fill="#F5F2EB">
+      <circle class="twinkle-a" cx="54" cy="96" r="1.8"/>
+      <circle class="twinkle-b" cx="148" cy="68" r="2.2"/>
+      <circle class="twinkle-c" cx="236" cy="144" r="1.5"/>
+      <circle class="twinkle-a" cx="98" cy="212" r="1.4" fill="#93C5FD"/>
+      <circle class="twinkle-b" cx="204" cy="284" r="1.9"/>
+      <circle class="twinkle-c" cx="42" cy="364" r="1.6" fill="#FDE68A"/>
+      <circle class="twinkle-a" cx="164" cy="436" r="1.4" fill="#93C5FD"/>
+      <circle class="twinkle-b" cx="76" cy="542" r="1.8"/>
+      <circle class="twinkle-c" cx="256" cy="614" r="1.5"/>
+      <circle class="twinkle-a" cx="132" cy="708" r="1.7" fill="#FDE68A"/>
+    </g>
+
+    <!-- 4-point astral stars -->
+    <g class="twinkle-b" fill="#FDE68A">
+      <polygon points="188,196 191,205 200,208 191,211 188,220 185,211 176,208 185,205"/>
+    </g>
+    <g class="twinkle-a" fill="#93C5FD">
+      <polygon points="68,424 71,432 79,435 71,438 68,446 65,438 57,435 65,432"/>
+    </g>
+
+    <!-- Faint glowing arcane rune ring (left margin) -->
+    <g transform="translate(128, 304)">
+      <circle r="108" fill="url(#runeAura)"/>
+      <g class="rune-spin-cw rune-pulse" fill="none">
+        <circle r="86" stroke="#E5B342" stroke-width="1.2" stroke-dasharray="10 6" opacity="0.55"/>
+        <circle r="70" stroke="#3B82F6" stroke-width="1" opacity="0.45"/>
+        <!-- Hexagram rune geometry -->
+        <polygon points="0,-68 59,34 -59,34" stroke="#E5B342" stroke-width="1" opacity="0.38"/>
+        <polygon points="0,68 59,-34 -59,-34" stroke="#93C5FD" stroke-width="1" opacity="0.35"/>
+      </g>
+      <circle r="14" fill="none" stroke="#93C5FD" stroke-width="1.2" opacity="0.42"/>
+      <circle r="4" fill="#FDE68A" opacity="0.55"/>
+    </g>
+
+    <!-- Distant Geffen horizon & small side turret -->
+    <path d="M0,790 Q120,730 245,785 L340,810 L340,1000 L0,1000 Z" fill="#111C33" opacity="0.88"/>
+    <g opacity="0.72">
+      <rect x="66" y="646" width="32" height="160" fill="url(#towerGrad)"/>
+      <polygon points="82,566 56,648 108,648" fill="url(#towerGrad)"/>
+      <line x1="82" y1="566" x2="82" y2="540" stroke="#E5B342" stroke-width="1.5" opacity="0.5"/>
+      <circle cx="82" cy="538" r="2.8" fill="#93C5FD" opacity="0.85"/>
+      <!-- Warm arched windows -->
+      <rect x="78" y="672" width="8" height="18" rx="4" fill="#FDE68A" opacity="0.45"/>
+      <rect x="78" y="718" width="8" height="16" rx="4" fill="#93C5FD" opacity="0.35"/>
+    </g>
+
+    <!-- Rising mana motes -->
+    <g fill="#60A5FA">
+      <circle class="mote-rise-1" cx="176" cy="760" r="2.6"/>
+      <circle class="mote-rise-2" cx="94" cy="810" r="2.1" fill="#FDE68A"/>
+      <circle class="mote-rise-3" cx="232" cy="700" r="1.9"/>
+    </g>
+  </g>
+
+  <!-- Right Margin: Iconic Geffen Tower silhouette, crescent moon & arcane sigil -->
+  <g id="right-margin" aria-hidden="true">
+    <!-- Subtle crescent moon -->
+    <g transform="translate(1480, 148)">
+      <circle r="38" fill="#FDE68A" opacity="0.08"/>
+      <path d="M10,-26 A26,26 0 1,0 10,26 A20,20 0 1,1 10,-26 Z" fill="#F5E6B8" opacity="0.58"/>
+    </g>
+
+    <!-- Twinkling stars -->
+    <g fill="#F5F2EB">
+      <circle class="twinkle-a" cx="1364" cy="96" r="1.6"/>
+      <circle class="twinkle-b" cx="1434" cy="76" r="2"/>
+      <circle class="twinkle-c" cx="1552" cy="112" r="1.7" fill="#93C5FD"/>
+      <circle class="twinkle-a" cx="1386" cy="238" r="1.5" fill="#FDE68A"/>
+      <circle class="twinkle-b" cx="1532" cy="268" r="1.9"/>
+      <circle class="twinkle-c" cx="1418" cy="378" r="1.6" fill="#93C5FD"/>
+      <circle class="twinkle-a" cx="1564" cy="430" r="1.5"/>
+      <circle class="twinkle-b" cx="1360" cy="526" r="1.7" fill="#FDE68A"/>
+      <circle class="twinkle-c" cx="1496" cy="602" r="1.4"/>
+    </g>
+
+    <g class="twinkle-c" fill="#93C5FD">
+      <polygon points="1402,188 1405,196 1413,199 1405,202 1402,210 1399,202 1391,199 1399,196"/>
+    </g>
+    <g class="twinkle-a" fill="#FDE68A">
+      <polygon points="1556,336 1559,344 1567,347 1559,350 1556,358 1553,350 1545,347 1553,344"/>
+    </g>
+
+    <!-- Faint rotating rune circle behind Geffen Tower -->
+    <g transform="translate(1486, 430)">
+      <circle r="118" fill="url(#runeAura)"/>
+      <g class="rune-spin-ccw rune-pulse" fill="none">
+        <circle r="94" stroke="#3B82F6" stroke-width="1.2" stroke-dasharray="14 8" opacity="0.52"/>
+        <circle r="76" stroke="#E5B342" stroke-width="1" stroke-dasharray="4 6" opacity="0.46"/>
+        <rect x="-52" y="-52" width="104" height="104" stroke="#93C5FD" stroke-width="0.9" opacity="0.28"/>
+        <rect x="-52" y="-52" width="104" height="104" transform="rotate(45)" stroke="#E5B342" stroke-width="0.9" opacity="0.28"/>
+      </g>
+    </g>
+
+    <!-- Iconic Geffen Tower silhouette (right edge) -->
+    <path d="M1260,825 Q1415,745 1600,775 L1600,1000 L1260,1000 Z" fill="#111C33" opacity="0.9"/>
+    <g>
+      <!-- Outer buttresses -->
+      <path d="M1426,820 L1448,720 L1462,720 L1452,820 Z" fill="url(#towerGrad)"/>
+      <path d="M1546,820 L1524,720 L1510,720 L1520,820 Z" fill="url(#towerGrad)"/>
+      <!-- Main shaft -->
+      <path d="M1448,828 L1462,576 L1510,576 L1524,828 Z" fill="url(#towerGrad)" stroke="#3B82F6" stroke-opacity="0.18" stroke-width="1"/>
+      <!-- Upper crown gallery -->
+      <rect x="1450" y="558" width="72" height="20" rx="2" fill="#1D2E50"/>
+      <polygon points="1486,434 1446,560 1526,560" fill="url(#towerGrad)" stroke="#E5B342" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Tower spire beacon -->
+      <line x1="1486" y1="434" x2="1486" y2="394" stroke="#E5B342" stroke-width="1.8" opacity="0.62"/>
+      <circle class="twinkle-a" cx="1486" cy="390" r="4.2" fill="#93C5FD"/>
+      <circle cx="1486" cy="390" r="10" fill="#3B82F6" opacity="0.22"/>
+      <!-- Faint gold/cyan tower windows -->
+      <rect x="1481" y="598" width="10" height="26" rx="5" fill="#FDE68A" opacity="0.52"/>
+      <rect x="1470" y="652" width="7" height="18" rx="3.5" fill="#93C5FD" opacity="0.38"/>
+      <rect x="1495" y="652" width="7" height="18" rx="3.5" fill="#93C5FD" opacity="0.38"/>
+      <rect x="1480" y="704" width="12" height="24" rx="6" fill="#FDE68A" opacity="0.36"/>
+    </g>
+
+    <!-- Rising mana motes -->
+    <g fill="#93C5FD">
+      <circle class="mote-rise-2" cx="1396" cy="740" r="2.3"/>
+      <circle class="mote-rise-1" cx="1548" cy="690" r="2.5" fill="#FDE68A"/>
+      <circle class="mote-rise-3" cx="1440" cy="640" r="1.8"/>
+    </g>
+  </g>
+
+  <!-- Strong readability contrast veil over center Chat reading column -->
+  <rect width="1600" height="1000" fill="url(#nightCenterVeil)"/>
+</svg>
